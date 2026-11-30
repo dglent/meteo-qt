@@ -592,7 +592,7 @@ Zem 990 hPa ir spiediens ĻOTI STIPRĀM un SPĒCĪGĀM viesuļvētrām, tornado 
         <location filename="../settings.py" line="167"/>
         <source>Temperature accuracy in system tray</source>
         <comment>Settings dialogue</comment>
-        <translation>Temperatūras precizitāte sistēmas teknē</translation>
+        <translation>Temperatūras precizitāte sistēmas ikonu joslā</translation>
     </message>
 </context>
 <context>
@@ -892,7 +892,7 @@ Zem 990 hPa ir spiediens ĻOTI STIPRĀM un SPĒCĪGĀM viesuļvētrām, tornado 
     <message>
         <location filename="../settings.py" line="221"/>
         <source>Font colour in the tray</source>
-        <translation>Fonta krāsa teknē</translation>
+        <translation>Fonta krāsa ikonu joslā</translation>
     </message>
     <message>
         <location filename="../settings.py" line="227"/>
@@ -1111,7 +1111,7 @@ Zem 990 hPa ir spiediens ĻOTI STIPRĀM un SPĒCĪGĀM viesuļvētrām, tornado 
         <location filename="../settings.py" line="240"/>
         <source>System tray icon</source>
         <comment>Setting to choose the type of the icon on the tray(only icon only text, icon&amp;text</comment>
-        <translation>Sistēmas teknes ikona</translation>
+        <translation>Sistēmas ikonu joslas ikona</translation>
     </message>
     <message>
         <location filename="../settings.py" line="264"/>
@@ -1129,7 +1129,7 @@ Zem 990 hPa ir spiediens ĻOTI STIPRĀM un SPĒCĪGĀM viesuļvētrām, tornado 
         <location filename="../settings.py" line="380"/>
         <source>Toggle tray icon interval</source>
         <comment>Label for the option of the checkbox to activate the toggle of the tray icon and temperature</comment>
-        <translation>Teknes ikonas pārslēgšanas intervāls</translation>
+        <translation>Ikonu joslas ikonas pārslēgšanas intervāls</translation>
     </message>
     <message>
         <location filename="../settings.py" line="394"/>
@@ -1153,13 +1153,13 @@ Zem 990 hPa ir spiediens ĻOTI STIPRĀM un SPĒCĪGĀM viesuļvētrām, tornado 
         <location filename="../settings.py" line="410"/>
         <source>Temperature font in system tray</source>
         <comment>Setting for the font size of the temperature in the tray icon</comment>
-        <translation>Temperatūras fonts sistēmas teknē</translation>
+        <translation>Temperatūras fonts sistēmas ikonu joslā</translation>
     </message>
     <message>
         <location filename="../settings.py" line="334"/>
         <source>Tray icon size and text position</source>
         <comment>This option concernes 2 dropdown liststo define the size to initialize the tray iconand the position of the temperature text in the icon</comment>
-        <translation>Teknes ikonas izmērs un teksta novietojums</translation>
+        <translation>Ikonu joslas ikonas izmērs un teksta novietojums</translation>
     </message>
     <message>
         <location filename="../settings.py" line="343"/>
@@ -1171,7 +1171,7 @@ Zem 990 hPa ir spiediens ĻOTI STIPRĀM un SPĒCĪGĀM viesuļvētrām, tornado 
         <location filename="../settings.py" line="352"/>
         <source>Tray icon initialization size (default size: 64x64)</source>
         <comment>Tooltip of the drowndrop list with icon sizes</comment>
-        <translation>Teknes ikonas sākotnējais izmērs (noklusējuma izmērs: 64x64)</translation>
+        <translation>Ikonu joslas ikonas sākotnējais izmērs (noklusējuma izmērs: 64x64)</translation>
     </message>
     <message>
         <location filename="../settings.py" line="371"/>
@@ -1357,7 +1357,7 @@ Zem 990 hPa ir spiediens ĻOTI STIPRĀM un SPĒCĪGĀM viesuļvētrām, tornado 
             github&lt;/a&gt;.</source>
         <translation>&lt;p&gt;Autors: Dimitrios Glentadakis
             &lt;a href=&quot;mailto:dglent@free.fr&quot;&gt;dglent@free.fr&lt;/a&gt;
-            &lt;p&gt;Vienkārša lietotne, kas sistēmas teknē rāda
+            &lt;p&gt;Vienkārša lietotne, kas sistēmas ikonu joslā rāda
             informāciju par laika apstākļiem.
             &lt;p&gt;Tīmekļa vietne: &lt;a href=&quot;https://github.com/dglent/meteo-qt&quot;&gt;
             https://github.com/dglent/meteo-qt&lt;/a&gt;
