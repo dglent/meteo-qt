@@ -777,7 +777,7 @@ Zem 990 hPa ir spiediens ĻOTI STIPRĀM un SPĒCĪGĀM viesuļvētrām, tornado 
     <message>
         <location filename="../settings.py" line="76"/>
         <source>Hebrew</source>
-        <translation>Ivrits</translation>
+        <translation>Ebreju</translation>
     </message>
     <message>
         <location filename="../settings.py" line="77"/>
