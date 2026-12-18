@@ -1254,7 +1254,7 @@ Per sota de 990 hPa hi ha la pressió per huracans, tornados i tifons molt dolen
     <message>
         <location filename="../meteo_qt.py" line="180"/>
         <source>Searching weather data...</source>
-        <translation>S&apos;estan cercant dades meteorològiques...</translation>
+        <translation>Se cerquen dades meteorològiques...</translation>
     </message>
     <message>
         <location filename="../meteo_qt.py" line="1971"/>
@@ -1279,7 +1279,7 @@ Per sota de 990 hPa hi ha la pressió per huracans, tornados i tifons molt dolen
     <message>
         <location filename="../meteo_qt.py" line="2584"/>
         <source>Fetching weather data...</source>
-        <translation>S&apos;estan recuperant les dades meteorològiques...</translation>
+        <translation>Es recuperen dades meteorològiques...</translation>
     </message>
     <message>
         <location filename="../meteo_qt.py" line="2600"/>
@@ -1486,7 +1486,7 @@ Per sota de 990 hPa hi ha la pressió per huracans, tornados i tifons molt dolen
         <location filename="../meteo_qt.py" line="2112"/>
         <source>Searching for weather data...</source>
         <comment>Tooltip (when mouse over the icon</comment>
-        <translation>S&apos;estan cercant dades meteorològiques...</translation>
+        <translation>Se cerquen dades meteorològiques...</translation>
     </message>
 </context>
 <context>
@@ -1541,7 +1541,7 @@ Per sota de 990 hPa hi ha la pressió per huracans, tornados i tifons molt dolen
         <location filename="../meteo_qt.py" line="786"/>
         <source>Fetching...</source>
         <comment>Weather info dialogue</comment>
-        <translation>S&apos;està recuperant...</translation>
+        <translation>Es recupera...</translation>
     </message>
 </context>
 <context>
